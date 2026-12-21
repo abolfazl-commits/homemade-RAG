@@ -14,7 +14,10 @@ collection = client.get_or_create_collection(
     )
 
 def generate_embeddings(pages: List):
-    chunks = chunk_text(pages[0]["text"])
+    chunks = []
+    for page in pages:
+        chunks.extend(chunk_text(page["text"]))
+        
     embeddings = model.encode(chunks).tolist()
     
     collection.add(
