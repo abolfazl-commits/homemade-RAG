@@ -3,12 +3,12 @@ import os
 
 def get_answer(question, context):
     llm = OpenAI(
-        api_key=os.environ("9router_key"),
-        base_url=os.environ("9router_base")
+        api_key=os.getenv("ROUTER_KEY"),
+        base_url=os.getenv("ROUTER_BASE")
     )
 
     response = llm.chat.completions.create(
-        model=os.environ("9router_model"),
+        model=os.getenv("ROUTER_MODEL"),
         messages=[
             {
                 "role": "system",
