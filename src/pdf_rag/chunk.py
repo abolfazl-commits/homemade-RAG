@@ -1,5 +1,5 @@
 
-def chunk_text(text, chunk_size=500):
+def chunk_text(text, chunk_size=120):
     words = text.split()
     
     chunks = []

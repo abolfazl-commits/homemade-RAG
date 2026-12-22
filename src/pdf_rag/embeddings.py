@@ -17,7 +17,7 @@ def generate_embeddings(pages: List):
     chunks = []
     for page in pages:
         chunks.extend(chunk_text(page["text"]))
-        
+
     embeddings = model.encode(chunks).tolist()
     
     collection.add(
@@ -34,7 +34,7 @@ def get_context(question):
 
     results = get_embeddings().query(
         query_embeddings=query_embeddings,
-        n_results=3
+        n_results=8
     )
     
     context = "\n".join(results["documents"][0])
