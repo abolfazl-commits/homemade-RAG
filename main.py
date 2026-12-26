@@ -1,7 +1,7 @@
 # from itertools import batched
-from pdf_rag.embeddings import generate_embeddings, get_context
-from pdf_rag.pdf import parse_pdf
-from pdf_rag.llm import get_answer
+from homemade_rag.embeddings import generate_embeddings, get_context
+from homemade_rag.pdf import parse_pdf
+from homemade_rag.llm import get_answer
 
 pages = parse_pdf()
 

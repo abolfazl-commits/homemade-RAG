@@ -1,4 +1,4 @@
-from pdf_rag.chunk import chunk_text
+from homemade_rag.chunk import chunk_text
 from sentence_transformers import SentenceTransformer
 from typing import List
 import chromadb
